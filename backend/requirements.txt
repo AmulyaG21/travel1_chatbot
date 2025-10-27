@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+httpx
+python-dotenv
+pydantic-settings
+python-multipart
+pyMuPDF
+python-docx
+google-generativeai
+requests
+sentence-transformers
+numpy
+pdfplumber
+google-search-results
+qdrant-client
